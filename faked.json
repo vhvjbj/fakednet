@@ -11,10 +11,22 @@
     {
       "name": "Netherlands",
       "flag": "NL",
+      "location": "Amsterdam, Netherlands",
       "host": "nl1.sshdtun.site",
       "port": "22",
       "user": "sshmax-xgggy",
       "pass": "ssfgyu",
+      "mode": "SSH Direct",
+      "sni": ""
+    },
+    {
+      "name": "France",
+      "flag": "FR",
+      "location": "Paris, France",
+      "host": "jp1.sshdtun.site",
+      "port": "22",
+      "user": "sshmax-erdvdhdh",
+      "pass": "gshduddhd",
       "mode": "SSH Direct",
       "sni": ""
     }
