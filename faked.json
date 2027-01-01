@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "url": "",
+  "notes": "",
+  "force": false,
+  "status": "",
+  "message": "",
+  "join_url": "https://t.me/EthioFreeNetCrypto",
+  "snis": ["imo.im", "m.facebook.com", "web.telegram.org"],
+  "servers": [
+    {
+      "name": "Netherlands",
+      "flag": "NL",
+      "host": "nl1.sshdtun.site",
+      "port": "22",
+      "user": "sshmax-xgggy",
+      "pass": "ssfgyu",
+      "mode": "SSH Direct",
+      "sni": ""
+    }
+  ]
+}
