@@ -13,7 +13,7 @@
       "flag": "NL",
       "location": "Amsterdam, Netherlands",
       "host": "nl1.sshdtun.site",
-      "port": "22",
+      "port": "443",
       "user": "sshmax-xgggy",
       "pass": "ssfgyu"
     },
@@ -22,7 +22,7 @@
       "flag": "FR",
       "location": "Paris, France",
       "host": "fi1.sshdtun.site",
-      "port": "22",
+      "port": "443",
       "user": "sshmax-vshsh",
       "pass": "vdhfhf"
     }
