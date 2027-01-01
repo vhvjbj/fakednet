@@ -9,6 +9,15 @@
   "snis": ["imo.im", "m.facebook.com", "web.telegram.org"],
   "servers": [
     {
+      "name": "Germany",
+      "flag": "DE",
+      "location": "Frankfurt, Germany",
+      "host": "nl1.sshdtun.site",
+      "port": "443",
+      "user": "sshmax-ethiopvs",
+      "pass": "vsgdyddd"
+    },
+    {
       "name": "Netherlands",
       "flag": "NL",
       "location": "Amsterdam, Netherlands",
@@ -16,6 +25,24 @@
       "port": "443",
       "user": "sshmax-xgggy",
       "pass": "ssfgyu"
+    },
+    {
+      "name": "Singapore",
+      "flag": "SG",
+      "location": "Singapore",
+      "host": "lv1.sshdtun.site",
+      "port": "443",
+      "user": "sshmax-gsgdhdh",
+      "pass": "gehdhfhfd"
+    },
+    {
+      "name": "United States",
+      "flag": "US",
+      "location": "New York, USA",
+      "host": "jp1.sshdtun.site",
+      "port": "443",
+      "user": "sshmax-vvsvsbvsbxv",
+      "pass": "gdhdhdhd"
     },
     {
       "name": "France",
