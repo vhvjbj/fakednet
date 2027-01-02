@@ -65,6 +65,15 @@
       "port": "443",
       "user": "sshmax-cjghhu",
       "pass": "xhbhjbgv"
+    },
+    {
+      "name": "Spain",
+      "flag": "ES",
+      "location": "Spain",
+      "host": "fr1.sshdtun.site",
+      "port": "443",
+      "user": "sshmax-fsfdgdg",
+      "pass": "vshdhdbfh"
     }
   ]
 }
