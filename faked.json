@@ -6,7 +6,11 @@
   "status": "",
   "message": "",
   "join_url": "https://t.me/EthioFreeNetCrypto",
-  "snis": ["imo.im", "m.facebook.com", "web.telegram.org"],
+  "snis": [
+    "imo.im",
+    "m.facebook.com",
+    "web.telegram.org"
+  ],
   "servers": [
     {
       "name": "Germany",
@@ -52,6 +56,15 @@
       "port": "443",
       "user": "sshmax-vshsh",
       "pass": "vdhfhf"
+    },
+    {
+      "name": "Canada",
+      "flag": "CA",
+      "location": "Canada",
+      "host": "fr1.sshdtun.site",
+      "port": "443",
+      "user": "sshmax-cjghhu",
+      "pass": "xhbhjbgv"
     }
   ]
 }
